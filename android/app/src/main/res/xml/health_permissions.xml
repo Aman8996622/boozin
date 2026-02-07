@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<health-permissions xmlns:android="http://schemas.android.com/apk/res/android">
+    <read-permission android:name="android.permission.health.READ_STEPS" />
+    <write-permission android:name="android.permission.health.WRITE_STEPS" />
+    <read-permission android:name="android.permission.health.READ_ACTIVE_ENERGY_BURNED" />
+    <write-permission android:name="android.permission.health.WRITE_ACTIVE_ENERGY_BURNED" />
+</health-permissions>
